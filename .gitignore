@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# Model artifacts (optional but recommended)
+*.joblib
+*.pkl
+
+# Data (optional if large/private)
+data/*.csv
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
